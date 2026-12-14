@@ -15,7 +15,7 @@
  * Plugin Name:       Feedzy RSS Feeds Lite
  * Plugin URI:        https://themeisle.com/plugins/feedzy-rss-feeds/
  * Description:       A small and lightweight RSS aggregator plugin. Fast and very easy to use, it allows you to aggregate multiple RSS feeds into your WordPress site through fully customizable shortcodes & widgets.
- * Version:           5.2.18
+ * Version:           5.2.19
  * Author:            Themeisle
  * Author URI:        http://themeisle.com
  * License:           GPL-2.0+
@@ -275,7 +275,7 @@ if ( FEEDZY_LOCAL_DEBUG ) {
 	 * @deprecated 5.1.0 Use Feedzy_Rss_Feeds_Log instead.
 	 */
 	function feedzy_themeisle_log_event( $name, $msg, $type, $file, $line ) {
-		if ( FEEDZY_NAME === $name ) {
+		if ( FEEDZY_NAME === $name && function_exists( 'error_log' ) ) {
 			error_log( sprintf( '%s (%s:%d): %s', $type, $file, $line, $msg ) );
 		}
 	}
