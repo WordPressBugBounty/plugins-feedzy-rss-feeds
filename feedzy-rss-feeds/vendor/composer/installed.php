@@ -1,9 +1,9 @@
 <?php return array(
     'root' => array(
         'name' => 'codeinwp/feedzy-rss-feeds',
-        'pretty_version' => 'v5.2.19',
-        'version' => '5.2.19.0',
-        'reference' => '2e592bf8a575cadd42e22ee8f44fea1a583e1ea7',
+        'pretty_version' => 'v5.2.20',
+        'version' => '5.2.20.0',
+        'reference' => 'a5fefe014e4fb12271d55e5b9b4e058665a8f144',
         'type' => 'wordpress-plugin',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -11,9 +11,9 @@
     ),
     'versions' => array(
         'codeinwp/feedzy-rss-feeds' => array(
-            'pretty_version' => 'v5.2.19',
-            'version' => '5.2.19.0',
-            'reference' => '2e592bf8a575cadd42e22ee8f44fea1a583e1ea7',
+            'pretty_version' => 'v5.2.20',
+            'version' => '5.2.20.0',
+            'reference' => 'a5fefe014e4fb12271d55e5b9b4e058665a8f144',
             'type' => 'wordpress-plugin',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),
